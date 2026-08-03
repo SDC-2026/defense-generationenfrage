@@ -1,0 +1,201 @@
+WS;Kategorie;Bezeichnung;gesamt;deutsch;international;weiblich;männlich;Erstsemester
+2025;Studierende;Studierende gesamt;12481;10908;1573;5176;7257;3413
+2025;Studierende;grundständige Bachelorstudiengänge;9889;8720;1169;4126;5722;2678
+2025;Studierende;postgraduale Masterstudiengänge;2115;1816;299;837;1274;508
+2025;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;477;372;105;213;261;227
+2025;Fächergruppe;(ohne Bezeichnung);131;123;8;91;40;70
+2025;Fächergruppe;Humanmedizin / Gesundheitswissenschaften;153;135;18;107;46;51
+2025;Fächergruppe;Ingenieurwissenschaften;6410;5554;856;1528;4866;1865
+2025;Fächergruppe;Kunst, Kunstwissenschaften;526;459;67;355;159;82
+2025;Fächergruppe;Mathematik, Naturwissenschaften;650;563;87;249;396;259
+2025;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;4611;4074;537;2846;1750;1086
+2025;Fakultät;Angewandte Chemie;307;267;40;149;155;109
+2025;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;490;432;58;190;297;225
+2025;Fakultät;Architektur;342;305;37;206;134;66
+2025;Fakultät;Bauingenieurwesen;717;677;40;195;520;232
+2025;Fakultät;Betriebswirtschaft;2969;2431;538;1477;1488;785
+2025;Fakultät;Design;516;450;66;349;156;82
+2025;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;1787;1539;248;403;1380;494
+2025;Fakultät;Informatik;1142;1008;134;229;909;298
+2025;Fakultät;Maschinenbau und Versorgungstechnik;1468;1241;227;216;1251;473
+2025;Fakultät;School of Health;237;216;21;189;48;76
+2025;Fakultät;Sozialwissenschaften;1523;1470;53;1218;295;290
+2025;Fakultät;Verfahrenstechnik;228;199;29;51;177;62
+2025;Fakultät;Werkstofftechnik;254;244;10;62;191;104
+2025;Fakultät;OHM Professional School;339;298;41;145;193;101
+2024;Studierende;Studierende gesamt;12717;11230;1487;5260;7425;3753
+2024;Studierende;grundständige Bachelorstudiengänge;10085;8978;1107;4195;5860;2965
+2024;Studierende;postgraduale Masterstudiengänge;2077;1796;281;825;1251;489
+2024;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;555;456;99;240;314;299
+2024;Fächergruppe;Humanmedizin / Gesundheitswissenschaften;204;190;14;164;40;63
+2024;Fächergruppe;Ingenieurwissenschaften;6515;5735;780;1585;4919;1961
+2024;Fächergruppe;Kunst, Kunstwissenschaften;512;455;57;355;151;78
+2024;Fächergruppe;Mathematik, Naturwissenschaften;637;570;67;241;392;305
+2024;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;4849;4280;569;2915;1923;1346
+2024;Fakultät;Angewandte Chemie;333;301;32;152;179;118
+2024;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;481;439;42;180;299;280
+2024;Fakultät;Architektur;410;366;44;235;173;103
+2024;Fakultät;Bauingenieurwesen;718;675;43;195;521;226
+2024;Fakultät;Betriebswirtschaft;2993;2474;519;1461;1531;885
+2024;Fakultät;Design;496;440;56;344;147;78
+2024;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;1975;1708;267;453;1520;605
+2024;Fakultät;Informatik;1131;1005;126;216;911;288
+2024;Fakultät;Maschinenbau und Versorgungstechnik;1311;1161;150;185;1124;437
+2024;Fakultät;School of Health;202;188;14;162;40;63
+2024;Fakultät;Sozialwissenschaften;1626;1573;53;1293;324;419
+2024;Fakultät;Verfahrenstechnik;248;214;34;64;184;64
+2024;Fakultät;Werkstofftechnik;259;250;9;78;181;73
+2024;Fakultät;OHM Professional School;369;310;59;141;228;101
+2023;Studierende;Studierende gesamt;12590;11132;1458;5219;7355;3307
+2023;Studierende;grundständige Bachelorstudiengänge;10003;8915;1088;4150;5837;2639
+2023;Studierende;postgraduale Masterstudiengänge;2122;1854;268;869;1253;468
+2023;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;465;363;102;200;265;200
+2023;Fächergruppe;Humanmedizin / Gesundheitswissenschaften;154;143;11;126;28;65
+2023;Fächergruppe;Ingenieurwissenschaften;6526;5777;749;1577;4943;1784
+2023;Fächergruppe;Kunst, Kunstwissenschaften;469;421;48;331;136;52
+2023;Fächergruppe;Mathematik, Naturwissenschaften;555;500;55;204;348;219
+2023;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;4886;4291;595;2981;1900;1187
+2023;Fakultät;Angewandte Chemie;362;324;38;165;196;138
+2023;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;395;368;27;148;244;175
+2023;Fakultät;Architektur;462;413;49;261;201;113
+2023;Fakultät;Bauingenieurwesen;724;670;54;198;526;187
+2023;Fakultät;Betriebswirtschaft;3000;2507;493;1520;1479;806
+2023;Fakultät;Design;469;421;48;331;136;52
+2023;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;1996;1724;272;444;1551;568
+2023;Fakultät;Informatik;1129;1011;118;202;923;303
+2023;Fakultät;Maschinenbau und Versorgungstechnik;1251;1141;110;177;1074;312
+2023;Fakultät;School of Health;154;143;11;126;28;65
+2023;Fakultät;Sozialwissenschaften;1615;1548;67;1301;311;304
+2023;Fakultät;Verfahrenstechnik;326;278;48;97;228;92
+2023;Fakultät;Werkstofftechnik;275;255;20;76;199;74
+2023;Fakultät;OHM Professional School;432;329;103;173;259;118
+2022;Studierende;Studierende gesamt;12787;11320;1467;5228;7553;3067
+2022;Studierende;grundständige Bachelorstudiengänge;10148;9079;1069;4177;5965;2470
+2022;Studierende;postgraduale Masterstudiengänge;2194;1904;290;860;1334;451
+2022;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;445;337;108;191;254;146
+2022;Fächergruppe;Humanmedizin / Gesundheitswissenschaften;103;97;6;82;21;57
+2022;Fächergruppe;Ingenieurwissenschaften;6685;5923;762;1539;5145;1726
+2022;Fächergruppe;Kunst, Kunstwissenschaften;455;416;39;314;139;54
+2022;Fächergruppe;Mathematik, Naturwissenschaften;558;502;56;219;339;135
+2022;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;4986;4382;604;3074;1909;1095
+2022;Fakultät;Angewandte Chemie;379;344;35;170;209;89
+2022;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;363;336;27;143;219;103
+2022;Fakultät;Architektur;467;423;44;260;207;135
+2022;Fakultät;Bauingenieurwesen;725;665;60;183;542;177
+2022;Fakultät;Betriebswirtschaft;3070;2599;471;1556;1513;739
+2022;Fakultät;Design;453;414;39;314;137;54
+2022;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;2028;1747;281;426;1601;547
+2022;Fakultät;Informatik;1081;979;102;186;895;265
+2022;Fakultät;Maschinenbau und Versorgungstechnik;1357;1220;137;191;1166;348
+2022;Fakultät;School of Health;103;97;6;82;21;57
+2022;Fakultät;Sozialwissenschaften;1547;1483;64;1269;277;293
+2022;Fakultät;Verfahrenstechnik;350;302;48;102;248;69
+2022;Fakultät;Werkstofftechnik;279;262;17;65;214;88
+2022;Fakultät;OHM Professional School;446;338;108;193;253;88
+2021;Studierende;Studierende gesamt;13091;11586;1505;5307;7782;3080
+2021;Studierende;grundständige Bachelorstudiengänge;10278;9181;1097;4222;6054;2435
+2021;Studierende;postgraduale Masterstudiengänge;2422;2114;308;931;1491;546
+2021;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;391;291;100;154;237;99
+2021;Fächergruppe;Humanmedizin / Gesundheitswissenschaften;49;46;4;43;6;49
+2021;Fächergruppe;Ingenieurwissenschaften;6971;6162;809;1572;5399;1746
+2021;Fächergruppe;Kunst, Kunstwissenschaften;437;399;38;306;129;51
+2021;Fächergruppe;Mathematik, Naturwissenschaften;600;553;47;222;378;150
+2021;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;5034;4426;608;3164;1870;1084
+2021;Fakultät;Angewandte Chemie;400;367;33;165;235;106
+2021;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;421;391;30;163;258;117
+2021;Fakultät;Architektur;479;434;45;272;207;132
+2021;Fakultät;Bauingenieurwesen;748;680;68;190;558;190
+2021;Fakultät;Betriebswirtschaft;3094;2647;447;1615;1479;718
+2021;Fakultät;Design;430;392;38;300;128;51
+2021;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;2157;1862;295;439;1718;552
+2021;Fakultät;Informatik;1090;983;107;192;898;240
+2021;Fakultät;Maschinenbau und Versorgungstechnik;1378;1235;143;173;1205;373
+2021;Fakultät;School of Health;49;46;3;43;6;49
+2021;Fakultät;Sozialwissenschaften;1534;1458;76;1280;254;291
+2021;Fakultät;Verfahrenstechnik;396;337;59;106;290;88
+2021;Fakultät;Werkstofftechnik;305;281;24;71;234;71
+2021;Fakultät;OHM Professional School;445;344;101;187;258;88
+2020;Studierende;Studierende gesamt;13006;11485;1521;5333;7670;3400
+2020;Studierende;grundständige Bachelorstudiengänge;10432;9288;1144;4317;6112;2792
+2020;Studierende;postgraduale Masterstudiengänge;2185;1915;270;857;1328;497
+2020;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;389;282;107;159;230;111
+2020;Fächergruppe;Ingenieurwissenschaften;6881;6033;848;1588;5293;1900
+2020;Fächergruppe;Kunst, Kunstwissenschaften;439;410;29;313;125;43
+2020;Fächergruppe;Mathematik, Naturwissenschaften;660;608;52;245;415;204
+2020;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;5026;4434;592;3187;1837;1253
+2020;Fakultät;Angewandte Chemie;437;402;35;185;252;138
+2020;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;459;431;28;164;294;140
+2020;Fakultät;Architektur;466;415;51;263;203;132
+2020;Fakultät;Bauingenieurwesen;771;698;73;202;569;263
+2020;Fakultät;Betriebswirtschaft;3023;2589;434;1629;1394;807
+2020;Fakultät;Design;429;401;28;306;122;43
+2020;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;2062;1738;324;434;1628;581
+2020;Fakultät;Informatik;1081;972;109;205;876;318
+2020;Fakultät;Maschinenbau und Versorgungstechnik;1304;1170;134;156;1148;342
+2020;Fakultät;Sozialwissenschaften;1537;1461;76;1285;251;344
+2020;Fakultät;Verfahrenstechnik;424;361;63;118;306;84
+2020;Fakultät;Werkstofftechnik;335;307;28;81;254;78
+2020;Fakultät;OHM Professional School;476;367;109;200;276;113
+2019;Studierende;Studierende gesamt;12746;11255;1491;5306;7440;3426
+2019;Studierende;grundständige Bachelorstudiengänge;10411;9260;1151;4423;5988;2816
+2019;Studierende;postgraduale Masterstudiengänge;1984;1749;235;748;1236;512
+2019;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;351;246;105;135;216;98
+2019;Fächergruppe;Ingenieurwissenschaften;6772;5933;839;1597;5175;1907
+2019;Fächergruppe;Kunst, Kunstwissenschaften;435;405;30;298;137;56
+2019;Fächergruppe;Mathematik, Naturwissenschaften;667;612;55;258;409;241
+2019;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;4886;4318;568;3158;1728;1236
+2019;Fakultät;Angewandte Chemie;422;388;34;180;242;138
+2019;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;539;514;25;228;311;236
+2019;Fakultät;Architektur;448;401;47;242;206;137
+2019;Fakultät;Bauingenieurwesen;667;598;69;184;483;173
+2019;Fakultät;Betriebswirtschaft;2782;2390;392;1536;1246;744
+2019;Fakultät;Design;425;396;29;290;135;56
+2019;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;2027;1728;299;444;1583;598
+2019;Fakultät;Informatik;974;869;105;197;777;286
+2019;Fakultät;Maschinenbau und Versorgungstechnik;1294;1162;132;130;1164;303
+2019;Fakultät;Sozialwissenschaften;1515;1447;68;1266;249;321
+2019;Fakultät;Verfahrenstechnik;532;449;83;151;381;184
+2019;Fakultät;Werkstofftechnik;374;347;27;87;287;107
+2019;Fakultät;OHM Professional School;455;349;106;186;269;115
+2018;Studierende;Studierende gesamt;12860;11392;1468;5302;7558;3386
+2018;Studierende;grundständige Bachelorstudiengänge;10613;9467;1146;4486;6127;2797
+2018;Studierende;postgraduale Masterstudiengänge;1894;1680;214;685;1209;465
+2018;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;353;245;108;131;222;124
+2018;Fächergruppe;Ingenieurwissenschaften;6886;6056;830;1591;5295;1883
+2018;Fächergruppe;Kunst, Kunstwissenschaften;432;401;31;296;136;56
+2018;Fächergruppe;Mathematik, Naturwissenschaften;642;593;49;245;397;241
+2018;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;4900;4342;558;3170;1730;1206
+2018;Fakultät;Angewandte Chemie;428;397;31;187;241;147
+2018;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;537;506;31;219;318;235
+2018;Fakultät;Architektur;419;372;47;234;185;105
+2018;Fakultät;Bauingenieurwesen;658;584;74;179;479;189
+2018;Fakultät;Betriebswirtschaft;2707;2329;378;1504;1203;700
+2018;Fakultät;Design;421;390;31;286;135;56
+2018;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;2088;1801;287;451;1637;602
+2018;Fakultät;Informatik;948;844;104;200;748;265
+2018;Fakultät;Maschinenbau und Versorgungstechnik;1372;1248;124;132;1240;305
+2018;Fakultät;Sozialwissenschaften;1580;1505;75;1316;264;306
+2018;Fakultät;Verfahrenstechnik;538;461;77;133;405;187
+2018;Fakultät;Werkstofftechnik;415;375;40;108;307;117
+2018;Fakultät;OHM Professional School;452;348;104;177;275;139
+2017;Studierende;Studierende gesamt;12834;11418;1416;5213;7621;3325
+2017;Studierende;grundständige Bachelorstudiengänge;10645;9541;1104;4430;6215;2785
+2017;Studierende;postgraduale Masterstudiengänge;1889;1690;199;686;1203;428
+2017;Studierende;weiterbildende Masterstudiengänge/ Zertifikate;300;187;113;97;203;112
+2017;Fächergruppe;Ingenieurwissenschaften;6898;6138;760;1576;5322;1855
+2017;Fächergruppe;Kunst, Kunstwissenschaften;434;408;26;278;156;65
+2017;Fächergruppe;Mathematik, Naturwissenschaften;584;544;40;225;359;213
+2017;Fächergruppe;Rechts-, Wirtschafts- und Sozialwissenschaften;4918;4328;590;3134;1784;1192
+2017;Fakultät;Angewandte Chemie;411;388;23;177;247;131
+2017;Fakultät;Angewandte Mathematik, Physik und Allgemeinwissenschaften;505;475;30;202;310;217
+2017;Fakultät;Architektur;435;385;50;239;201;118
+2017;Fakultät;Bauingenieurwesen;628;558;70;171;459;170
+2017;Fakultät;Betriebswirtschaft;2744;2354;390;1611;1231;713
+2017;Fakultät;Design;428;403;25;278;156;65
+2017;Fakultät;Elektrotechnik Feinwerktechnik Informationstechnik;2060;1822;238;457;1650;488
+2017;Fakultät;Informatik;945;843;102;204;762;288
+2017;Fakultät;Maschinenbau und Versorgungstechnik;1458;1337;121;152;1342;353
+2017;Fakultät;Sozialwissenschaften;1522;1449;73;1318;260;280
+2017;Fakultät;Verfahrenstechnik;514;445;69;137;381;195
+2017;Fakultät;Werkstofftechnik;432;395;37;112;330;142
+2017;Fakultät;OHM Professional School;433;324;109;155;292;139
