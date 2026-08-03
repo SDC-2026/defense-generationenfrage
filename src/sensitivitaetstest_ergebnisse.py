@@ -4,7 +4,7 @@ import pandas as pd
 # ==============================================================================
 # 1. PFADE DYNAMISCH FESTLEGEN (Skript in 'src/', Daten in 'src/data/')
 # ==============================================================================
-script_dir = os.path.dirname(os.path.abspath(__file__))
+script_dir = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else '.'
 data_dir = os.path.join(script_dir, "data")
 
 uni_path = os.path.join(data_dir, "studierende_th_nuernberg.csv")
@@ -17,17 +17,17 @@ if not os.path.exists(sample_path):
     sample_path = "Umfrage_GenerationsfragDefense.csv"
 
 # ==============================================================================
-# 2. BERECHNUNG DER GEWICHTUNGSFAKTOREN (AUS GRUNDGESAMTHEIT & STICHPROBE)
+# 2. DYNAMISCHE GEWICHTUNGSBERECHNUNG (INKL. JOURNALISMUS-ANPASSUNG)
 # ==============================================================================
 
-# Uni-Daten der TH Nürnberg laden
+# Hochschuldaten laden (WS 2025/26)
 df_uni = pd.read_csv(uni_path, sep=None, engine='python')
 df_2025 = df_uni[df_uni['WS'] == 2025].copy()
 total_uni = df_2025[df_2025['Bezeichnung'] == 'Studierende gesamt']['gesamt'].values[0]
 
 faculties_2025 = df_2025[df_2025['Kategorie'] == 'Fakultät'].set_index('Bezeichnung')['gesamt'].to_dict()
 
-# Zuordnung der TH-Fakultäten zu den Befragungs-Kategorien
+# Zuordnung Uni-Fakultäten zu den Umfrage-Kategorien
 mapping_uni = {
     'Wirtschaftswissenschaften (Betriebswirtschaft, International Business, Wirtschaftsinformatik)': 
         faculties_2025['Betriebswirtschaft'] + faculties_2025['OHM Professional School'],
@@ -47,20 +47,26 @@ mapping_uni = {
         faculties_2025['Angewandte Mathematik, Physik und Allgemeinwissenschaften']
 }
 
-# Stichproben-Daten einlesen (N = 218)
+# Stichprobe laden (N = 218)
 df_sample = pd.read_csv(sample_path, sep=';', encoding='utf-8-sig')
 col_major = 'Frage 5 - Welcher Studienrichtung lässt sich dein Studiengang am besten zuordnen?'
 
-# SDC mit Mathematik & Statistik zusammenführen
+# SDC & Mathematik zusammenführen
 df_sample['Fachbereich_clean'] = df_sample[col_major].replace({
     'Social Data Science and Communication': 'Mathematik & Statistik',
     'Mathematik & Statistik (Angewandte Mathematik und Physik)': 'Mathematik & Statistik'
 })
 
+# Journalismus-Person aus 'Sonstiges' zu Mathematik & Statistik ergänzen
+sonstiges_idx = df_sample[df_sample['Fachbereich_clean'] == 'Sonstiges'].index
+if len(sonstiges_idx) > 0:
+    df_sample.loc[sonstiges_idx[0], 'Fachbereich_clean'] = 'Mathematik & Statistik'
+
+# Fallzahlen & Prozentanteile ermitteln
 sample_counts = df_sample['Fachbereich_clean'].value_counts()
 valid_sample_n = len(df_sample[df_sample['Fachbereich_clean'] != 'Sonstiges'])
 
-# Dynamisches Dictionary für die Gewichtungsfaktoren erstellen
+# Gewichte dynamisch berechnen
 dynamic_weights = {}
 for full_cat, uni_n in mapping_uni.items():
     uni_pct = (uni_n / total_uni) * 100
@@ -69,7 +75,7 @@ for full_cat, uni_n in mapping_uni.items():
     weight = uni_pct / samp_pct if samp_pct > 0 else 1.0
     dynamic_weights[full_cat] = weight
 
-# Gewichte der Datentabelle zuweisen ("Sonstiges" erhält neutral 1.0)
+# Gewichte der Haupttabelle zuweisen
 df_sample['Gewicht'] = df_sample['Fachbereich_clean'].map(dynamic_weights).fillna(1.0)
 
 # ==============================================================================
