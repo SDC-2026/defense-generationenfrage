@@ -7,11 +7,11 @@
 //   - src/charts/butterfly/butterfly-data.json
 //
 // Gemeinsamer Ablauf für alle Charts:
-// 1. CSV in src/data/ finden (die mit den meisten Zeilen, falls mehrere dort liegen)
+// 1. Feste CSV-Datei src/data/Umfrage_GenerationsfrageDefense.csv laden
 // 2. Auf Gen-Z-Altersgruppen filtern: unter 18, 18-21, 22-25, 26-29 Jahre
 // 3. Pro Chart die benötigten Spalten auswerten und als JSON schreiben
 
-import { readFileSync, writeFileSync, readdirSync } from "fs";
+import { readFileSync, writeFileSync, existsSync } from "fs";
 import { parse } from "csv-parse/sync";
 import path from "path";
 import { fileURLToPath } from "url";
@@ -51,27 +51,18 @@ function loadCsv(filePath) {
   return parse(raw, { delimiter: ";", columns: true, relax_column_count: true });
 }
 
-// ─── CSV finden und laden ───
+// ─── Feste CSV-Datei laden ───
 
-const csvFiles = readdirSync(dataDir).filter((f) => f.toLowerCase().endsWith(".csv"));
+const CSV_FILE = "Umfrage_GenerationsfrageDefense.csv";
+const csvPath = path.join(dataDir, CSV_FILE);
 
-if (csvFiles.length === 0) {
-  console.error(`✗ Keine CSV-Datei in ${dataDir} gefunden.`);
+if (!existsSync(csvPath)) {
+  console.error(`✗ Datei "${CSV_FILE}" wurde nicht in ${dataDir} gefunden.`);
   process.exit(1);
 }
 
-let bestFile = null;
-let bestRecords = null;
-
-for (const file of csvFiles) {
-  const records = loadCsv(path.join(dataDir, file));
-  if (!bestRecords || records.length > bestRecords.length) {
-    bestFile = file;
-    bestRecords = records;
-  }
-}
-
-const allRecords = bestRecords;
+const bestFile = CSV_FILE;
+const allRecords = loadCsv(csvPath);
 const columns = Object.keys(allRecords[0]);
 
 const cGender = findColumn(columns, "Frage 1 -");

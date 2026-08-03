@@ -5,15 +5,14 @@
 // (siehe "predev" / "prebuild" in package.json).
 //
 // Was das Script macht:
-// 1. Findet die CSV-Datei in src/data/ (die mit den meisten Zeilen,
-//    falls mehrere CSVs dort liegen)
+// 1. Lädt die feste Datei src/data/Umfrage_GenerationsfrageDefense.csv
 // 2. Filtert auf Gen-Z-Altersgruppen: unter 18, 18-21, 22-25, 26-29 Jahre
 // 3. Berechnet x = Frage 10 (Wehrdienst-Bereitschaft),
 //    y = Mittelwert aus Frage 15, 17, 18, 19 (Gesellschaftsvertrag),
 //    g = Geschlecht (w/m/d/k)
 // 4. Schreibt das Ergebnis als JSON
 
-import { readFileSync, writeFileSync, readdirSync } from "fs";
+import { readFileSync, writeFileSync, existsSync } from "fs";
 import { parse } from "csv-parse/sync";
 import path from "path";
 import { fileURLToPath } from "url";
@@ -60,26 +59,17 @@ function loadCsv(filePath) {
   return parse(raw, { delimiter: ";", columns: true, relax_column_count: true });
 }
 
-// CSV-Datei in src/data finden (die mit den meisten Zeilen = die rohe Exportdatei)
-const csvFiles = readdirSync(dataDir).filter((f) => f.toLowerCase().endsWith(".csv"));
+// Feste CSV-Datei in src/data laden
+const CSV_FILE = "Umfrage_GenerationsfrageDefense.csv";
+const csvPath = path.join(dataDir, CSV_FILE);
 
-if (csvFiles.length === 0) {
-  console.error(`✗ Keine CSV-Datei in ${dataDir} gefunden.`);
+if (!existsSync(csvPath)) {
+  console.error(`✗ Datei "${CSV_FILE}" wurde nicht in ${dataDir} gefunden.`);
   process.exit(1);
 }
 
-let bestFile = null;
-let bestRecords = null;
-
-for (const file of csvFiles) {
-  const records = loadCsv(path.join(dataDir, file));
-  if (!bestRecords || records.length > bestRecords.length) {
-    bestFile = file;
-    bestRecords = records;
-  }
-}
-
-const records = bestRecords;
+const bestFile = CSV_FILE;
+const records = loadCsv(csvPath);
 const columns = Object.keys(records[0]);
 
 const cGender = findColumn(columns, "Frage 1 -");

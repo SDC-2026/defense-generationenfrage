@@ -1,38 +1,38 @@
 {
   "alle": {
-    "rettung": 25.6,
-    "militar": 20.7,
-    "okologie": 20.3,
-    "sozial": 18.1,
-    "befreiung": 11,
-    "verweigerung": 4.4,
-    "n": 227
+    "rettung": 26.6,
+    "militar": 21.6,
+    "okologie": 21.1,
+    "sozial": 17.4,
+    "befreiung": 10.1,
+    "verweigerung": 3.2,
+    "n": 218
   },
   "Mann": {
-    "rettung": 30.8,
-    "militar": 31.7,
-    "okologie": 15.8,
-    "sozial": 8.3,
-    "befreiung": 10,
-    "verweigerung": 3.3,
-    "n": 120
+    "rettung": 31.9,
+    "militar": 32.8,
+    "okologie": 16.4,
+    "sozial": 7.8,
+    "befreiung": 8.6,
+    "verweigerung": 2.6,
+    "n": 116
   },
   "Frau": {
-    "rettung": 21.1,
-    "militar": 6.7,
-    "okologie": 25.6,
-    "sozial": 33.3,
-    "befreiung": 10,
-    "verweigerung": 3.3,
-    "n": 90
+    "rettung": 21.6,
+    "militar": 6.8,
+    "okologie": 26.1,
+    "sozial": 31.8,
+    "befreiung": 10.2,
+    "verweigerung": 3.4,
+    "n": 88
   },
   "Divers": {
-    "rettung": 9.1,
-    "militar": 27.3,
-    "okologie": 27.3,
-    "sozial": 9.1,
-    "befreiung": 18.2,
-    "verweigerung": 9.1,
-    "n": 11
+    "rettung": 11.1,
+    "militar": 33.3,
+    "okologie": 33.3,
+    "sozial": 11.1,
+    "befreiung": 11.1,
+    "verweigerung": 0,
+    "n": 9
   }
 }
