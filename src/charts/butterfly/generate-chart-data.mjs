@@ -77,43 +77,6 @@ if (!cGender || !cAge) {
 const records = allRecords.filter((row) => AGE_GROUPS.includes(row[cAge]));
 
 console.log(`→ Quelle: "${bestFile}" (${allRecords.length} Zeilen gesamt, ${records.length} nach Gen-Z-Filter)`);
-
-// ==========================================================
-// SCATTERPLOT: Wehrdienst-Bereitschaft & Gesellschaftsvertrag
-// x = Frage 10, y = Mittelwert aus Frage 15, 17, 18, 19 (Frage 16 bewusst ausgeschlossen)
-// ==========================================================
-
-function generateScatterData() {
-  const c10 = findColumn(columns, "Frage 10 -");
-  const c15 = findColumn(columns, "Frage 15 -");
-  const c17 = findColumn(columns, "Frage 17 -");
-  const c18 = findColumn(columns, "Frage 18 -");
-  const c19 = findColumn(columns, "Frage 19 -");
-
-  if (!c10 || !c15 || !c17 || !c18 || !c19) {
-    console.error("✗ Scatterplot: Konnte nicht alle benötigten Spalten finden. Übersprungen.");
-    return;
-  }
-
-  const data = [];
-
-  for (const row of records) {
-    const x = LIKERT_MAP[row[c10]];
-    const vals = [row[c15], row[c17], row[c18], row[c19]].map((v) => LIKERT_MAP[v]);
-
-    if (x === undefined || vals.some((v) => v === undefined)) continue;
-
-    const y = Math.round((vals.reduce((a, b) => a + b, 0) / vals.length) * 100) / 100;
-    const g = GENDER_MAP[row[cGender]] ?? "k";
-
-    data.push({ x, y, g });
-  }
-
-  const outputPath = path.join(chartsDir, "scatterchart", "wehrpflicht-scatter-data.json");
-  writeFileSync(outputPath, JSON.stringify(data, null, 2));
-  console.log(`✓ Scatterplot: ${data.length} Datenpunkte → src/charts/scatterchart/wehrpflicht-scatter-data.json`);
-}
-
 // ==========================================================
 // BUTTERFLY: Frage 6 (wirtschaftliche Zukunft) vs. Frage 9 (politische Wahrnehmung)
 // Prozentuale Verteilung je Antwortstufe (1-5), aufgeschlüsselt nach Geschlecht
@@ -150,7 +113,9 @@ function generateButterflyData() {
     alle: validRows,
     Mann: validRows.filter((r) => r[cGender] === "Mann"),
     Frau: validRows.filter((r) => r[cGender] === "Frau"),
-    Divers: validRows.filter((r) => r[cGender] === "Divers")
+    Divers: validRows.filter((r) => r[cGender] === "Divers"),
+    // Nur für die n-Anzeige im Footnote, kein Filter-Button in der UI
+    keineAngabe: validRows.filter((r) => r[cGender] === "keine Angabe")
   };
 
   const result = {};
@@ -166,93 +131,3 @@ function generateButterflyData() {
   writeFileSync(outputPath, JSON.stringify(result, null, 2));
   console.log(`✓ Butterfly: n=${result.alle.n} → src/charts/butterfly/butterfly-data.json`);
 }
-
-// ==========================================================
-// PICTOGRAM: Frage 21
-// Bevorzugter Einsatzbereich bei allgemeiner Dienstpflicht
-// ==========================================================
-
-function generatePictogramData() {
-
-  const c21 = findColumn(columns, "Frage 21 -");
-
-  if (!c21) {
-    console.error("✗ Pictogram: Konnte Frage 21 nicht finden. Übersprungen.");
-    return;
-  }
-
-  const ANSWERS = {
-    "Ziviler Rettungsdienst (Katastrophenschutz, Feuerwehr, THW)": "rettung",
-    "Militärischer Dienst (Bundeswehr)": "militar",
-    "Ökologischer Dienst (Umweltschutz, Klimaprojekte, Forstwirtschaft)": "okologie",
-    "Sozialer Dienst (Pflege, Altenhilfe, soziale Einrichtungen)": "sozial",
-    "Ich würde versuchen, mich aus gesundheitlichen oder persönlichen Gründen offiziell vom Dienst befreien zu lassen.": "befreiung",
-    "Ich würde den Dienst komplett verweigern, selbst wenn mir dadurch rechtliche Konsequenzen (z. B. Geldstrafen) drohen.": "verweigerung"
-  };
-
-  const validRows = records.filter(
-    (row) => ANSWERS[row[c21]] !== undefined
-  );
-
-  function pctDist(rows) {
-
-    const n = rows.length;
-
-    const counts = {
-      rettung: 0,
-      militar: 0,
-      okologie: 0,
-      sozial: 0,
-      befreiung: 0,
-      verweigerung: 0
-    };
-
-    rows.forEach((row) => {
-      const key = ANSWERS[row[c21]];
-      if (key) counts[key]++;
-    });
-
-    const result = {};
-
-    for (const key of Object.keys(counts)) {
-      result[key] =
-        n > 0 ? Math.round((counts[key] / n) * 1000) / 10 : 0;
-    }
-
-    result.n = n;
-
-    return result;
-  }
-
-  const groups = {
-    alle: validRows,
-    Mann: validRows.filter((r) => r[cGender] === "Mann"),
-    Frau: validRows.filter((r) => r[cGender] === "Frau"),
-    Divers: validRows.filter((r) => r[cGender] === "Divers")
-  };
-
-  const result = {};
-
-  for (const [name, rows] of Object.entries(groups)) {
-    result[name] = pctDist(rows);
-  }
-
-  const outputPath = path.join(
-    chartsDir,
-    "pictogram_chart",
-    "pictogram-data.json"
-  );
-
-  console.log("OUTPUT:", outputPath);
-  console.log("RESULT:", result);
-
-  writeFileSync(outputPath, JSON.stringify(result, null, 2));
-
-  console.log(
-    `✓ Pictogram: n=${result.alle.n} → src/charts/pictogram_chart/pictogram-data.json`
-  );
-}
-
-generateScatterData();
-generateButterflyData();
-generatePictogramData();

@@ -158,6 +158,7 @@ function render() {
   <span>Männlich: n=${DATA.Mann.n}</span>
   <span>Weiblich: n=${DATA.Frau.n}</span>
   <span>Divers: n=${DATA.Divers.n}</span>
+  <span>Keine Angabe: n=${DATA.keineAngabe.n}</span>
 </div>
 
     <div class="bf-insights">
